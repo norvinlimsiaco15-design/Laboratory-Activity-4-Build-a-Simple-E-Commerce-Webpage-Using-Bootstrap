@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-Commerce</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">NM REPUBLIC SHOP</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section id="products" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Products</h2>
+
+        <div class="row g-4">
+
+            
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://scontent.fdvo2-1.fna.fbcdn.net/v/t39.30808-6/602465633_122097059445185197_2374420896475067668_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=13d280&_nc_ohc=j8ycVz9e7gMQ7kNvwHOPB-_&_nc_oc=Adr5OvCuzBPP0F7K0lGLVDMy1U4mVeXyyWo1zd1FH3SnN0-l1OMKaj8KgYtxdYOLnGfEZLHqufY3EoxtypZpuFs3&_nc_zt=23&_nc_ht=scontent.fdvo2-1.fna&_nc_gid=mN-q7_miYSj2o7QbeD8QIQ&_nc_ss=7a32e&oh=00_AfwIbgZLXtJOnqWtJwc25DasXt2yHIObJuL4NRPSbrogfQ&oe=69C718B1" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Product 1</h5>
+                        <p class="card-text">$10.00</p>
+                        <button class="btn btn-primary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://scontent.fdvo2-1.fna.fbcdn.net/v/t39.30808-6/605095981_122097057765185197_9122340907094562490_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=13d280&_nc_ohc=SmEbkR1dmE8Q7kNvwEgTgfT&_nc_oc=AdoqebmbcIK2rC8Otca9zYbsXGQvySfwlvXUMaMpFpPm4KSpiN_tQm0y_9Nzzeg8NOY74Lg0tz8DbVFdsUlYPxcv&_nc_zt=23&_nc_ht=scontent.fdvo2-1.fna&_nc_gid=Fh9MScNj0VAoLurxPEGJMg&_nc_ss=7a32e&oh=00_Afzz4XRzH-40xBeGe59ylaq0f2gZ2vOET_E5UE9SutkDmQ&oe=69C73E06" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Product 2</h5>
+                        <p class="card-text">$15.00</p>
+                        <button class="btn btn-primary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://scontent.fdvo2-2.fna.fbcdn.net/v/t39.30808-6/605570337_122097053829185197_6561874207411851245_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=13d280&_nc_ohc=xQR9qrJQn-kQ7kNvwGKeaK1&_nc_oc=AdrZa10KEe4GV-FZEZvexlQlTXXRaUgQg7HEFHYGbx7FssfKBY0wUI1KbS9VUeirMweMG87g7JDZbTanEvhE6Riz&_nc_zt=23&_nc_ht=scontent.fdvo2-2.fna&_nc_gid=jI2NM_NA0H1k-LcoH2sQrg&_nc_ss=7a32e&oh=00_AfwowyP7Fupyjw1wxpMwuYcjryovtmhm-RZL7ruFm8v5ew&oe=69C7286C" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Product 3</h5>
+                        <p class="card-text">$20.00</p>
+                        <button class="btn btn-primary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Order Form</h2>
+
+        <form>
+            <div class="row">
+
+                
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name" required>
+                </div>
+
+                
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+
+                
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Select Product</label>
+                    <select class="form-select">
+                        <option>Product 1</option>
+                        <option>Product 2</option>
+                        <option>Product 3</option>
+                    </select>
+                </div>
+
+                
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Quantity</label>
+                    <input type="number" class="form-control" min="1" value="1">
+                </div>
+
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn-success px-5">Submit Order</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+
+<footer class="bg-dark text-white text-center py-3">
+    <p>Follow us: 
+        <a href="#" class="text-white">Facebook</a> | 
+        <a href="#" class="text-white">Instagram</a> | 
+        <a href="#" class="text-white">Twitter</a>
+    </p>
+    <p>Contact: nvr.republic_shop@gmail.com</p>
+    <p>&copy; 2026 NM REPUBLIC SHOP. All rights reserved.</p>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
